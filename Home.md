@@ -25,7 +25,7 @@ and de library dependence on Module Gradle:
 
 Sync your project and it's done!
 
-# Double Tap View Elements
+# Elements
 
 These are some Double Tap View elements and names.
 
@@ -40,7 +40,6 @@ This is an example of a Double Tap View with all custom attributes:
         android:id="@+id/doubleTapView"
         android:layout_width="200dp"
         android:layout_height="200dp"
-        android:background="#CCC"
         app:animatedViewAnimation="@anim/bounce_in_out"
         app:animatedViewBackground="@drawable/background_view"
         app:animatedViewBackgroundColor="@color/colorAccent"
