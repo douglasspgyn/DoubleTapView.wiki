@@ -17,7 +17,7 @@ You just need to add the Maven Jitpack repository on Project Gradle:
  }
 ```
 
-and de library dependence on Module Gradle:
+and the library dependence on Module Gradle:
 
 ```xml
  dependencies {
@@ -203,6 +203,11 @@ doubleTapView.getDoubleTapEventListener();
 ### Background Image View
 
 That's the image on the back of all.
+
+```java
+doubleTapView.getBackgroundImageView()
+```
+
 It's fully compatible with other librarys like Picasso.
 
 ```java
