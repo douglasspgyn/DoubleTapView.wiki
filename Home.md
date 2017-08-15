@@ -4,7 +4,7 @@ A customizable view with a cool animation and a simple listener.
 
 I'm open to suggestions and bug reports to try to improve it.
 
-![](http://i.imgur.com/7reSNWr.gif) 
+![](http://i.imgur.com/2MgD59J.gif) 
 
 # Add to your project
 
