@@ -43,7 +43,7 @@ This is an example of a Double Tap View with all custom attributes:
         android:layout_width="200dp"
         android:layout_height="200dp"
         app:animatedViewAnimation="@anim/bounce_in_out"
-        app:animatedViewBackground="@drawable/background_view"
+        app:animatedViewBackground="@drawable/round_background_view"
         app:animatedViewBackgroundColor="@color/colorPrimary"
         app:animatedViewDrawable="@drawable/ic_android"
         app:animatedViewDrawableColor="@color/colorAccent"
@@ -63,7 +63,7 @@ app:animatedViewAnimation="@anim/bounce_in_out"
 That's a drawable used as background of the animated view.
 
 ```xml
-app:animatedViewBackground="@drawable/background_view"
+app:animatedViewBackground="@drawable/round_background_view"
 ```
 
 ### Animated View Background Color
@@ -132,9 +132,9 @@ doubleTapView.setAnimatedViewAnimation(R.anim.bounce_in_out);
 That's a drawable used as background of the animated view.
 
 ```java
-doubleTapView.setAnimatedViewBackground(R.drawable.background_view);
-doubleTapView.setAnimatedViewDrawable(getResources().getDrawable(R.drawable.background_view));
-doubleTapView.setAnimatedViewDrawable(ContextCompat.getDrawable(this, R.drawable.background_view));
+doubleTapView.setAnimatedViewBackground(R.drawable.round_background_view);
+doubleTapView.setAnimatedViewDrawable(getResources().getDrawable(R.drawable.round_background_view));
+doubleTapView.setAnimatedViewDrawable(ContextCompat.getDrawable(this, R.drawable.round_background_view));
 ```
 
 ### Animated View Background Color
