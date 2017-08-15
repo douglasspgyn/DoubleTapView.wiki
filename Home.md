@@ -44,8 +44,9 @@ This is an example of a Double Tap View with all custom attributes:
         android:layout_height="200dp"
         app:animatedViewAnimation="@anim/bounce_in_out"
         app:animatedViewBackground="@drawable/background_view"
-        app:animatedViewBackgroundColor="@color/colorAccent"
+        app:animatedViewBackgroundColor="@color/colorPrimary"
         app:animatedViewDrawable="@drawable/ic_android"
+        app:animatedViewDrawableColor="@color/colorAccent"
         app:animatedViewMeasure="100dp"
         app:backgroundScaleType="centerInside" />
 ```
@@ -70,7 +71,7 @@ app:animatedViewBackground="@drawable/background_view"
 The color of the Animated View Background.
 
 ```xml
-app:animatedViewBackgroundColor="@color/colorAccent"
+app:animatedViewBackgroundColor="@color/colorPrimary"
 ```
 
 ### Animated View Drawable
@@ -79,6 +80,14 @@ The drawable displayed on the top of all.
 
 ```xml
 app:animatedViewDrawable="@drawable/ic_android"
+```
+
+### Animated View Drawable Color
+
+The color of the drawable displayed on the top of all.
+
+```xml
+app:animatedViewDrawableColor="@color/colorAccent"
 ```
 
 ### Animated View Measure
@@ -105,8 +114,9 @@ A simple example with some Double Tap View custom attributes programmatically:
 ```java
 doubleTapView.setAnimatedViewAnimation(R.anim.bounce_in_out);
 doubleTapView.setAnimatedViewBackground(R.drawable.background_view);
-doubleTapView.setAnimatedViewBackgroundColor(R.color.colorAccent);
+doubleTapView.setAnimatedViewBackgroundColor(R.color.colorPrimary);
 doubleTapView.setAnimatedViewDrawable(R.drawable.ic_android);
+doubleTapView.setAnimatedViewDrawableColor(R.color.colorAccent);
 doubleTapView.setAnimatedViewMeasure(100);
 ```
 
@@ -132,8 +142,8 @@ doubleTapView.setAnimatedViewDrawable(ContextCompat.getDrawable(this, R.drawable
 The color of the Animated View Background.
 
 ```java
-doubleTapView.setAnimatedViewBackgroundColor("#FF4081");
-doubleTapView.setAnimatedViewBackgroundColor(R.color.colorAccent);
+doubleTapView.setAnimatedViewBackgroundColor("#3F51B5");
+doubleTapView.setAnimatedViewBackgroundColor(R.color.colorPrimary);
 ```
 
 ### Animated View Drawable
@@ -144,6 +154,15 @@ The drawable displayed on the top of all.
 doubleTapView.setAnimatedViewDrawable(R.drawable.ic_android);
 doubleTapView.setAnimatedViewDrawable(getResources().getDrawable(R.drawable.ic_android));
 doubleTapView.setAnimatedViewDrawable(ContextCompat.getDrawable(this, R.drawable.ic_android));
+```
+
+### Animated View DrawableColor
+
+The color of the Animated View Drawable.
+
+```java
+doubleTapView.setAnimatedViewBackgroundColor("#FF4081");
+doubleTapView.setAnimatedViewBackgroundColor(R.color.colorAccent);
 ```
 
 ### Animated View Measure
