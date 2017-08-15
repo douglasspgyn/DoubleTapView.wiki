@@ -1,6 +1,6 @@
 **Double Tap View** is an Android library to create an animation when double tap a custom view.
 
-A customizable view with a cool animation when double tap it and a simple listener.
+A customizable view with a cool animation and a simple listener.
 
 I'm open to suggestions and bug reports to try to improve it.
 
@@ -211,7 +211,7 @@ That's the image on the back of all.
 doubleTapView.getBackgroundImageView()
 ```
 
-It's fully compatible with other librarys like Picasso.
+It's fully compatible with other libraries like Picasso.
 
 ```java
 Picasso.with(this).load("http://i.imgur.com/DvpvklR.png").into(doubleTapView.getBackgroundImageView());
