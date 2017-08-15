@@ -66,6 +66,8 @@ That's a drawable used as background of the animated view.
 app:animatedViewBackground="@drawable/round_background_view"
 ```
 
+You can use any drawable but in the library is included _round_background_view_ (default), _square_background_view_ and _heart_background_view_.
+
 ### Animated View Background Color
 
 The color of the Animated View Background.
@@ -136,6 +138,7 @@ doubleTapView.setAnimatedViewBackground(R.drawable.round_background_view);
 doubleTapView.setAnimatedViewDrawable(getResources().getDrawable(R.drawable.round_background_view));
 doubleTapView.setAnimatedViewDrawable(ContextCompat.getDrawable(this, R.drawable.round_background_view));
 ```
+You can use any drawable but in the library is included _round_background_view_ (default), _square_background_view_ and _heart_background_view_.
 
 ### Animated View Background Color
 
