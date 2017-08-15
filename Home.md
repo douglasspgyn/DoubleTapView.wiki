@@ -1,6 +1,6 @@
 **Double Tap View** is an Android library to create an animation when double tap a custom view.
 
-It's fully customizable and really easy to use.
+A customizable view with a cool animation when double tap it and a simple listener.
 
 I'm open to suggestions and bug reports to try to improve it.
 
