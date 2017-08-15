@@ -4,6 +4,8 @@ It's fully customizable and really easy to use.
 
 I'm open to suggestions and bug reports to try to improve it.
 
+![](http://i.imgur.com/7reSNWr.gif) 
+
 # Add to your project
 
 You just need to add the Maven Jitpack repository on Project Gradle:
