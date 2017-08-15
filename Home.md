@@ -113,7 +113,7 @@ A simple example with some Double Tap View custom attributes programmatically:
 
 ```java
 doubleTapView.setAnimatedViewAnimation(R.anim.bounce_in_out);
-doubleTapView.setAnimatedViewBackground(R.drawable.background_view);
+doubleTapView.setAnimatedViewBackground(R.drawable.round_background_view);
 doubleTapView.setAnimatedViewBackgroundColor(R.color.colorPrimary);
 doubleTapView.setAnimatedViewDrawable(R.drawable.ic_android);
 doubleTapView.setAnimatedViewDrawableColor(R.color.colorAccent);
